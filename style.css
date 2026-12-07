@@ -71,7 +71,8 @@ nav ul li a:hover {
 .nav-actions {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 14px;
+    flex-wrap: wrap;
 }
 
 .lang-switch {
@@ -81,7 +82,7 @@ nav ul li a:hover {
     padding: 6px 12px;
     border-radius: 6px;
     cursor: pointer;
-    font-size: 0.88rem;
+    font-size: 0.9rem;
     font-weight: 600;
     transition: border-color 0.2s ease, color 0.2s ease;
 }
@@ -199,11 +200,13 @@ section h2 {
 .skill-card ul {
     list-style: none;
     margin-top: 8px;
+    text-align: start;
 }
 
 .skill-card ul li {
     margin-bottom: 8px;
     padding-inline-start: 16px;
+    padding-left: 0;
     position: relative;
     font-size: 0.95rem;
 }
@@ -211,6 +214,8 @@ section h2 {
 .skill-card ul li::before {
     content: "•";
     position: absolute;
+    left: auto;
+    right: auto;
     inset-inline-start: 0;
     color: var(--accent-color);
     font-weight: bold;
@@ -230,7 +235,7 @@ section h2 {
 
 .project-meta {
     display: block;
-    font-size: 0.82rem;
+    font-size: 0.85rem;
     color: var(--muted-color);
     margin-top: 12px;
 }
