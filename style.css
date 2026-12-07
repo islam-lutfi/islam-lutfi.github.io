@@ -199,27 +199,25 @@ section h2 {
 
 .skill-card ul {
     list-style: none;
-    margin-top: 8px;
-    text-align: start;
+    margin-top: 10px;
 }
 
 .skill-card ul li {
-    margin-bottom: 8px;
-    padding-inline-start: 22px;
-    padding-left: 0;
-    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 9px;
     font-size: 0.95rem;
 }
 
 .skill-card ul li::before {
     content: "•";
-    position: absolute;
-    left: auto;
-    right: auto;
-    inset-inline-start: 2px;
     color: var(--accent-color);
     font-weight: bold;
+    line-height: 1.5;
+    flex-shrink: 0;
 }
+
 .project-card .tech-tag {
     display: inline-block;
     font-size: 0.84rem;
