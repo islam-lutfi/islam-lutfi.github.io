@@ -1,134 +1,154 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Islam Lutfi - Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إسلام لطفي | Islam Lutfi</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 24px;
+      border-bottom: 1px solid #222;
+    }
+    .lang-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid #444;
+      background: #141414;
+      color: #fff;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .container {
+      max-width: 900px;
+      margin: 32px auto;
+      padding: 0 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .card {
+      border: 1px solid #262626;
+      border-radius: 12px;
+      padding: 16px;
+      background: #0d0d0d;
+    }
+  </style>
 </head>
 <body>
+  <header class="topbar">
+    <strong id="brandName">إسلام لطفي</strong>
+    <button class="lang-btn" id="langToggle" type="button">English</button>
+  </header>
 
-    <header>
-        <div class="logo">Islam Lutfi</div>
-        <nav>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <section id="hero" class="hero">
-        <div class="hero-content">
-            <h1>Hi, I'm <span>Islam Lutfi</span></h1>
-            <h2>Software Developer | Embedded Systems &amp; Hardware Maintenance</h2>
-            <p>Building mobile and desktop applications (Flutter, C#, C++), ESP32 hardware prototypes, and practical diagnostics for smartphones and computers.</p>
-            <div class="cta-buttons">
-                <a href="#projects" class="btn primary-btn">View Projects</a>
-                <a href="#contact" class="btn secondary-btn">Contact Me</a>
-            </div>
-        </div>
+  <main class="container">
+    <section>
+      <h1 id="heroTitle">مطور برمجيات ومختص أنظمة مدمجة وصيانة أجهزة</h1>
+      <p id="heroDesc">
+        مقيم في حلب، سوريا. أعمل على تطوير التطبيقات والأنظمة المدمجة (ESP32) وحلول قواعد البيانات وصيانة العتاد.
+      </p>
+      <p>
+        <a href="https://github.com/islam-lutfi" target="_blank">GitHub</a> ·
+        <a href="mailto:islam.lutfi@outlook.com">islam.lutfi@outlook.com</a>
+      </p>
     </section>
 
-    <section id="about" class="about">
-        <h2>About Me</h2>
-        <p>I am an Information Technology student and developer based in Aleppo, Syria. I combine cross-platform mobile and software development with hands-on experience in ESP32 embedded systems, electronics diagnostics, and smartphone and computer maintenance.</p>
+    <section style="margin-top: 32px;">
+      <h2 id="skillsHeading">المهارات</h2>
+      <div class="grid" id="skillsGrid"></div>
     </section>
 
-    <section id="skills" class="skills">
-        <h2>Technical Skills</h2>
-        <div class="skills-grid">
-            <div class="skill-card">
-                <i class="fa-solid fa-code"></i>
-                <h3>Software &amp; Databases</h3>
-                <ul>
-                    <li>Flutter &amp; Dart</li>
-                    <li>C#, C++, HTML5, CSS3, JavaScript, Three.js</li>
-                    <li>MySQL, Firebase, Supabase</li>
-                    <li>Git &amp; GitHub</li>
-                </ul>
-            </div>
-            <div class="skill-card">
-                <i class="fa-solid fa-microchip"></i>
-                <h3>Embedded &amp; Hardware</h3>
-                <ul>
-                    <li>ESP32, ESP32-S3, Arduino, PlatformIO, BLE</li>
-                    <li>Smartphone Hardware &amp; Software Servicing</li>
-                    <li>Laptop &amp; PC Diagnostics and Repair</li>
-                    <li>Electronics &amp; OS Troubleshooting</li>
-                </ul>
-            </div>
-        </div>
+    <section style="margin-top: 32px;">
+      <h2 id="projectsHeading">المشاريع</h2>
+      <div class="grid" id="projectsGrid"></div>
     </section>
+  </main>
 
-    <section id="projects" class="projects">
-        <h2>Featured Projects</h2>
-        <div class="projects-grid">
-            <div class="project-card">
-                <h3>SharePull</h3>
-                <span class="tech-tag">Flutter • Dart • Nearby Connections</span>
-                <p>Offline peer-to-peer Android file sharing application for fast local transfers without internet.</p>
-            </div>
-            <div class="project-card">
-                <h3>Sultan Agent</h3>
-                <span class="tech-tag">Flutter • Dart • AI APIs</span>
-                <p>Mobile assistant app supporting multimodal interactions across text and media.</p>
-            </div>
-            <div class="project-card">
-                <h3>ESP32 Password &amp; TOTP Vault</h3>
-                <span class="tech-tag">C++ • PlatformIO • ESP32 • BLE</span>
-                <p>Standalone hardware security device with touch display, credential vault, TOTP, and BLE time sync.</p>
-            </div>
-            <div class="project-card">
-                <h3>Wi-Fi Motion Sensing Prototype</h3>
-                <span class="tech-tag">C++ • ESP32-S3 • Three.js</span>
-                <p>Wireless signal-based motion sensing firmware and visualization for an informatics engineering graduation project.</p>
-            </div>
-            <div class="project-card">
-                <h3>Educational Center System</h3>
-                <span class="tech-tag">C# • MySQL</span>
-                <p>Database-backed management application for student records, schedules, and payments.</p>
-            </div>
-        </div>
-    </section>
+  <script>
+    const content = {
+      ar: {
+        lang: "ar",
+        dir: "rtl",
+        btn: "English",
+        title: "إسلام لطفي | مطور برمجيات وأنظمة مدمجة",
+        brand: "إسلام لطفي",
+        heroTitle: "مطور برمجيات ومختص أنظمة مدمجة وصيانة أجهزة",
+        heroDesc: "مقيم في حلب، سوريا. أعمل على تطوير التطبيقات والأنظمة المدمجة (ESP32) وحلول قواعد البيانات وصيانة العتاد.",
+        skillsHeading: "المهارات",
+        projectsHeading: "المشاريع",
+        skills: [
+          { title: "البرمجة والتطبيقات", desc: "Flutter, Dart, C#, C++, HTML5, CSS3, JavaScript, Three.js" },
+          { title: "قواعد البيانات والخدمات السحابية", desc: "MySQL, Firebase, Supabase, REST APIs" },
+          { title: "الأنظمة المدمجة والصيانة", desc: "ESP32, ESP32-S3, Arduino, PlatformIO, BLE, فحص وصيانة الأجهزة" }
+        ],
+        projects: [
+          { title: "SharePull", desc: "مشاركة الملفات محلياً بين الأجهزة بدون إنترنت عبر Nearby Connections." },
+          { title: "Sultan Agent", desc: "مساعد تفاعلي متعدد الوسائط مبني بـ Flutter." },
+          { title: "ESP32 Password & TOTP Vault", desc: "خزنة كلمات مرور ومصادقة TOTP على ESP32 مع شاشة لمس ومزامنة BLE." },
+          { title: "Wi-Fi Motion Sensing Prototype", desc: "نموذج استشعار حركة لاسلكي بشريحتي ESP32-S3 وتصور تفاعلي بـ C++ وThree.js." },
+          { title: "نظام إدارة المراكز التعليمية", desc: "إدارة الطلاب، الدورات، الجداول الدراسية، والمدفوعات." }
+        ]
+      },
+      en: {
+        lang: "en",
+        dir: "ltr",
+        btn: "العربية",
+        title: "Islam Lutfi | Software Developer & Embedded Systems",
+        brand: "Islam Lutfi",
+        heroTitle: "Software Developer, Embedded Systems & Hardware Maintenance",
+        heroDesc: "Based in Aleppo, Syria. Building applications, ESP32 embedded prototypes, database solutions, and hardware diagnostics.",
+        skillsHeading: "Skills",
+        projectsHeading: "Projects",
+        skills: [
+          { title: "Software & Apps", desc: "Flutter, Dart, C#, C++, HTML5, CSS3, JavaScript, Three.js" },
+          { title: "Databases & Cloud", desc: "MySQL, Firebase, Supabase, REST APIs" },
+          { title: "Embedded & Hardware", desc: "ESP32, ESP32-S3, Arduino, PlatformIO, BLE, Device Diagnostics & Repair" }
+        ],
+        projects: [
+          { title: "SharePull", desc: "Offline peer-to-peer local file sharing via Nearby Connections." },
+          { title: "Sultan Agent", desc: "Multimodal interactive assistant built with Flutter." },
+          { title: "ESP32 Password & TOTP Vault", desc: "ESP32 password and TOTP authenticator vault with touch UI and BLE sync." },
+          { title: "Wi-Fi Motion Sensing Prototype", desc: "RF/Wi-Fi motion sensing prototype using two ESP32-S3 boards, C++, and Three.js." },
+          { title: "Educational Center Management System", desc: "Management system for students, courses, schedules, and payments." }
+        ]
+      }
+    };
 
-    <section id="services" class="services">
-        <h2>What I Offer</h2>
-        <div class="services-grid">
-            <div class="service-box">
-                <i class="fa-mobile-screen-button"></i>
-                <h3>App &amp; Software Development</h3>
-                <p>Developing Flutter mobile apps, desktop tools, and database-driven solutions.</p>
-            </div>
-            <div class="service-box">
-                <i class="fa-solid fa-microchip"></i>
-                <h3>Embedded Prototyping</h3>
-                <p>Building and programming ESP32/ESP32-S3 hardware prototypes and sensor/display interfaces.</p>
-            </div>
-            <div class="service-box">
-                <i class="fa-solid fa-screwdriver-wrench"></i>
-                <h3>Hardware &amp; System Repair</h3>
-                <p>Diagnosing and fixing smartphone, laptop, PC, and electronic issues along with OS setup.</p>
-            </div>
-        </div>
-    </section>
+    let currentLang = "ar";
 
-    <section id="contact" class="contact">
-        <h2>Get In Touch</h2>
-        <p>Available for software/embedded projects, technical collaboration, and hardware support.</p>
-        <div class="social-links">
-            <a href="mailto:islam.lutfi@outlook.com"><i class="fa-solid fa-envelope"></i> Email</a>
-            <a href="https://github.com/islam-lutfi" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
-        </div>
-    </section>
+    function renderPage(lang) {
+      const data = content[lang];
+      document.documentElement.lang = data.lang;
+      document.documentElement.dir = data.dir;
+      document.title = data.title;
+      document.getElementById("langToggle").textContent = data.btn;
+      document.getElementById("brandName").textContent = data.brand;
+      document.getElementById("heroTitle").textContent = data.heroTitle;
+      document.getElementById("heroDesc").textContent = data.heroDesc;
+      document.getElementById("skillsHeading").textContent = data.skillsHeading;
+      document.getElementById("projectsHeading").textContent = data.projectsHeading;
 
-    <footer>
-        <p>&copy; 2026 Islam Lutfi. All Rights Reserved.</p>
-    </footer>
+      document.getElementById("skillsGrid").innerHTML = data.skills
+        .map(s => `<div class="card"><h3>${s.title}</h3><p>${s.desc}</p></div>`)
+        .join("");
 
+      document.getElementById("projectsGrid").innerHTML = data.projects
+        .map(p => `<div class="card"><h3>${p.title}</h3><p>${p.desc}</p></div>`)
+        .join("");
+    }
+
+    document.getElementById("langToggle").addEventListener("click", () => {
+      currentLang = currentLang === "ar" ? "en" : "ar";
+      renderPage(currentLang);
+    });
+
+    renderPage(currentLang);
+  </script>
 </body>
 </html>
