@@ -1,105 +1,54 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>إسلام لطفي | Islam Lutfi</title>
+  <title>Islam Lutfi | Software Developer & Embedded Systems</title>
   <link rel="stylesheet" href="style.css" />
-  <style>
-    body {
-      background-color: #050505;
-    }
-    header {
-      background-color: rgba(10, 12, 16, 0.96);
-    }
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-    .lang-switch {
-      background: #11151c;
-      color: #f0f6fc;
-      border: 1px solid #30363d;
-      padding: 6px 12px;
-      border-radius: 6px;
-      cursor: pointer;
-      font-size: 0.9rem;
-      font-weight: 600;
-    }
-    .lang-switch:hover {
-      border-color: #58a6ff;
-      color: #58a6ff;
-    }
-    .meta-line {
-      font-size: 0.92rem;
-      color: #8b949e;
-      margin-bottom: 22px;
-    }
-    .skill-card ul {
-      text-align: start;
-    }
-    .skill-card ul li {
-      padding-inline-start: 16px;
-      padding-left: 0;
-    }
-    .skill-card ul li::before {
-      left: auto;
-      right: auto;
-      inset-inline-start: 0;
-    }
-    .project-meta {
-      font-size: 0.85rem;
-      color: #8b949e;
-      margin-top: 10px;
-      display: block;
-    }
-  </style>
 </head>
 <body>
   <header>
-    <div class="logo" id="brandName">إسلام لطفي</div>
+    <div class="logo" id="brandName">Islam Lutfi</div>
     <nav>
       <ul>
-        <li><a href="#skills" id="navSkills">المهارات</a></li>
-        <li><a href="#projects" id="navProjects">المشاريع</a></li>
-        <li><a href="#contact" id="navContact">التواصل</a></li>
+        <li><a href="#skills" id="navSkills">Skills</a></li>
+        <li><a href="#projects" id="navProjects">Projects</a></li>
+        <li><a href="#contact" id="navContact">Contact</a></li>
       </ul>
     </nav>
     <div class="nav-actions">
-      <button type="button" class="lang-switch" id="langBtn">EN</button>
+      <button type="button" class="lang-switch" id="langBtn">عربي</button>
     </div>
   </header>
 
   <section class="hero">
     <div>
-      <h1 id="heroTitle">إسلام لطفي</h1>
-      <h2 id="heroRole">مطور برمجيات · أنظمة مدمجة (ESP32) · صيانة أجهزة</h2>
+      <h1 id="heroTitle">Islam Lutfi</h1>
+      <h2 id="heroRole">Software Developer · Embedded Systems (ESP32) · Hardware Maintenance</h2>
       <p id="heroSummary">
-        طالب تقانة معلومات في السنة الخامسة في حلب، سوريا. أعمل على بناء التطبيقات والأنظمة المدمجة وواجهات البيانات، مع خبرة عملية في فحص وصيانة الهواتف والحواسيب.
+        Information Technology student in Aleppo, Syria. Building applications, embedded systems, and database-backed tools alongside hands-on mobile and PC diagnostics and repair.
       </p>
-      <div class="meta-line" id="heroMeta">حلب، سوريا · islam.lutfi@outlook.com</div>
+      <div class="meta-line" id="heroMeta">Aleppo, Syria · islam.lutfi@outlook.com</div>
       <div>
-        <a href="#projects" class="btn primary-btn" id="btnProjects">استعراض المشاريع</a>
+        <a href="#projects" class="btn primary-btn" id="btnProjects">View Projects</a>
         <a href="https://github.com/islam-lutfi" target="_blank" rel="noopener" class="btn secondary-btn" id="btnGithub">GitHub</a>
       </div>
     </div>
   </section>
 
   <section id="skills">
-    <h2 id="skillsTitle">المهارات التقنية</h2>
+    <h2 id="skillsTitle">Technical Skills</h2>
     <div class="skills-grid" id="skillsContainer"></div>
   </section>
 
   <section id="projects">
-    <h2 id="projectsTitle">المشاريع العملية</h2>
+    <h2 id="projectsTitle">Practical Projects</h2>
     <div class="projects-grid" id="projectsContainer"></div>
   </section>
 
   <section class="contact" id="contact">
-    <h2 id="contactTitle">التواصل</h2>
-    <p id="contactDesc">للمشاريع البرمجية أو الأنظمة المدمجة أو فرص التدريب والعمل:</p>
+    <h2 id="contactTitle">Contact</h2>
+    <p id="contactDesc">For software development, embedded prototypes, internships, or technical roles:</p>
     <div class="social-links">
       <a href="mailto:islam.lutfi@outlook.com">islam.lutfi@outlook.com</a>
       <a href="https://github.com/islam-lutfi" target="_blank" rel="noopener">github.com/islam-lutfi</a>
@@ -107,78 +56,11 @@
   </section>
 
   <footer>
-    <span id="footerText">إسلام لطفي · حلب، سوريا</span>
+    <span id="footerText">Islam Lutfi · Aleppo, Syria</span>
   </footer>
 
   <script>
     const pageData = {
-      ar: {
-        lang: "ar",
-        dir: "rtl",
-        title: "إسلام لطفي | مطور برمجيات وأنظمة مدمجة",
-        brand: "إسلام لطفي",
-        navSkills: "المهارات",
-        navProjects: "المشاريع",
-        navContact: "التواصل",
-        langBtn: "EN",
-        heroTitle: "إسلام لطفي",
-        heroRole: "مطور برمجيات · أنظمة مدمجة (ESP32) · صيانة أجهزة",
-        heroSummary: "طالب تقانة معلومات في السنة الخامسة في حلب، سوريا. أعمل على بناء التطبيقات والأنظمة المدمجة وواجهات البيانات، مع خبرة عملية في فحص وصيانة الهواتف والحواسيب.",
-        heroMeta: "حلب، سوريا · islam.lutfi@outlook.com",
-        btnProjects: "استعراض المشاريع",
-        btnGithub: "GitHub",
-        skillsTitle: "المهارات التقنية",
-        projectsTitle: "المشاريع العملية",
-        contactTitle: "التواصل",
-        contactDesc: "للمشاريع البرمجية أو الأنظمة المدمجة أو فرص التدريب والعمل:",
-        footerText: "إسلام لطفي · حلب، سوريا",
-        skills: [
-          {
-            title: "البرمجة والتطبيقات",
-            items: ["Flutter و Dart", "C# و C++", "HTML5، CSS3، JavaScript، Three.js"]
-          },
-          {
-            title: "قواعد البيانات والربط",
-            items: ["MySQL", "Firebase و Supabase", "Git وواجهات برمجة التطبيقات"]
-          },
-          {
-            title: "الأنظمة المدمجة والصيانة",
-            items: ["ESP32 و ESP32-S3 و Arduino", "PlatformIO و BLE", "تشخيص وصيانة الهواتف والحواسيب"]
-          }
-        ],
-        projects: [
-          {
-            name: "SharePull",
-            tech: "Flutter · Nearby Connections",
-            desc: "نقل الملفات محلياً بين الأجهزة بدون اتصال إنترنت.",
-            note: "تطبيق مخصص لمشاركة الملفات"
-          },
-          {
-            name: "Sultan Agent",
-            tech: "Flutter · Multimodal UI",
-            desc: "تطبيق تفاعلي متعدد الوسائط مبني بـ Flutter.",
-            note: "نموذج تطبيق تفاعلي"
-          },
-          {
-            name: "ESP32 Password & TOTP Vault",
-            tech: "ESP32 · PlatformIO · BLE · Touch UI",
-            desc: "خزنة كلمات مرور ومولد رموز TOTP على متحكم ESP32 مع شاشة لمس ومزامنة زمنية عبر BLE.",
-            note: "نظام مدمج أمني"
-          },
-          {
-            name: "Wi-Fi Motion Sensing Prototype",
-            tech: "ESP32-S3 · C++ · Three.js",
-            desc: "نموذج استشعار حركة لاسلكي باستخدام شريحتي ESP32-S3 مع تمثيل بصري تفاعلي.",
-            note: "نموذج بحثي وتجريبي"
-          },
-          {
-            name: "نظام إدارة المراكز التعليمية",
-            tech: "Database · Management System",
-            desc: "إدارة بيانات الطلاب، الدورات، الجداول الدراسية، والمدفوعات للمراكز التعليمية.",
-            note: "نظام إداري"
-          }
-        ]
-      },
       en: {
         lang: "en",
         dir: "ltr",
@@ -190,7 +72,7 @@
         langBtn: "عربي",
         heroTitle: "Islam Lutfi",
         heroRole: "Software Developer · Embedded Systems (ESP32) · Hardware Maintenance",
-        heroSummary: "Fifth-year Information Technology student in Aleppo, Syria. Building applications, embedded systems, and database-backed tools alongside hands-on mobile and PC diagnostics and repair.",
+        heroSummary: "Information Technology student in Aleppo, Syria. Building applications, embedded systems, and database-backed tools alongside hands-on mobile and PC diagnostics and repair.",
         heroMeta: "Aleppo, Syria · islam.lutfi@outlook.com",
         btnProjects: "View Projects",
         btnGithub: "GitHub",
@@ -245,10 +127,77 @@
             note: "Management system"
           }
         ]
+      },
+      ar: {
+        lang: "ar",
+        dir: "rtl",
+        title: "إسلام لطفي | مطور برمجيات وأنظمة مدمجة",
+        brand: "إسلام لطفي",
+        navSkills: "المهارات",
+        navProjects: "المشاريع",
+        navContact: "التواصل",
+        langBtn: "EN",
+        heroTitle: "إسلام لطفي",
+        heroRole: "مطور برمجيات · أنظمة مدمجة (ESP32) · صيانة أجهزة",
+        heroSummary: "طالب تقانة معلومات في حلب، سوريا. أعمل على بناء التطبيقات والأنظمة المدمجة وواجهات البيانات، مع خبرة عملية في فحص وصيانة الهواتف والحواسيب.",
+        heroMeta: "حلب، سوريا · islam.lutfi@outlook.com",
+        btnProjects: "استعراض المشاريع",
+        btnGithub: "GitHub",
+        skillsTitle: "المهارات التقنية",
+        projectsTitle: "المشاريع العملية",
+        contactTitle: "التواصل",
+        contactDesc: "للمشاريع البرمجية أو الأنظمة المدمجة أو فرص التدريب والعمل:",
+        footerText: "إسلام لطفي · حلب، سوريا",
+        skills: [
+          {
+            title: "البرمجة والتطبيقات",
+            items: ["Flutter و Dart", "C# و C++", "HTML5، CSS3، JavaScript، Three.js"]
+          },
+          {
+            title: "قواعد البيانات والربط",
+            items: ["MySQL", "Firebase و Supabase", "Git وواجهات برمجة التطبيقات"]
+          },
+          {
+            title: "الأنظمة المدمجة والصيانة",
+            items: ["ESP32 و ESP32-S3 و Arduino", "PlatformIO و BLE", "تشخيص وصيانة الهواتف والحواسيب"]
+          }
+        ],
+        projects: [
+          {
+            name: "SharePull",
+            tech: "Flutter · Nearby Connections",
+            desc: "نقل الملفات محلياً بين الأجهزة بدون اتصال إنترنت.",
+            note: "تطبيق مخصص لمشاركة الملفات"
+          },
+          {
+            name: "Sultan Agent",
+            tech: "Flutter · Multimodal UI",
+            desc: "تطبيق تفاعلي متعدد الوسائط مبني بـ Flutter.",
+            note: "نموذج تطبيق تفاعلي"
+          },
+          {
+            name: "ESP32 Password & TOTP Vault",
+            tech: "ESP32 · PlatformIO · BLE · Touch UI",
+            desc: "خزنة كلمات مرور ومولد رموز TOTP على متحكم ESP32 مع شاشة لمس ومزامنة زمنية عبر BLE.",
+            note: "نظام مدمج أمني"
+          },
+          {
+            name: "Wi-Fi Motion Sensing Prototype",
+            tech: "ESP32-S3 · C++ · Three.js",
+            desc: "نموذج استشعار حركة لاسلكي باستخدام شريحتي ESP32-S3 مع تمثيل بصري تفاعلي.",
+            note: "نموذج بحثي وتجريبي"
+          },
+          {
+            name: "نظام إدارة المراكز التعليمية",
+            tech: "Database · Management System",
+            desc: "إدارة بيانات الطلاب، الدورات، الجداول الدراسية، والمدفوعات للمراكز التعليمية.",
+            note: "نظام إداري"
+          }
+        ]
       }
     };
 
-    let activeLang = "ar";
+    let activeLang = "en";
 
     function render(lang) {
       const d = pageData[lang];
@@ -295,7 +244,7 @@
     }
 
     document.getElementById("langBtn").addEventListener("click", () => {
-      activeLang = activeLang === "ar" ? "en" : "ar";
+      activeLang = activeLang === "en" ? "ar" : "en";
       render(activeLang);
     });
 
