@@ -1,12 +1,12 @@
 # islam-lutfi.github.io
 
-Personal portfolio repository for **Islam Lutfi** — Software Developer, Embedded Systems (ESP32), and Hardware Maintenance Specialist based in Aleppo, Syria[cite: 14].
+Personal portfolio repository for **Islam Lutfi** — Software Developer, Embedded Systems (ESP32), and Hardware Maintenance Specialist based in Aleppo, Syria.
 
 ## Overview (EN)
-- **Software & Web:** Flutter, Dart, C#, C++, HTML5, CSS3, JavaScript, Three.js[cite: 14]
-- **Databases & Backend:** MySQL, Firebase, Supabase, REST APIs[cite: 14]
-- **Embedded & Hardware:** ESP32, ESP32-S3, Arduino, PlatformIO, BLE, Smartphone & PC Diagnostics/Repair[cite: 14]
-- **Key Projects:** SharePull, Sultan Agent, ESP32 Password & TOTP Vault, Wi-Fi Motion Sensing Prototype, Educational Center Management System[cite: 14]
+- **Software & Web:** Flutter, Dart, C#, C++, HTML5, CSS3, JavaScript, Three.js
+- **Databases & Backend:** MySQL, Firebase, Supabase, REST APIs
+- **Embedded & Hardware:** ESP32, ESP32-S3, Arduino, PlatformIO, BLE, Smartphone & PC Diagnostics/Repair
+- **Key Projects:** SharePull, Sultan Agent, ESP32 Password & TOTP Vault, Wi-Fi Motion Sensing Prototype, Educational Center Management System
 
 ## نبذة مختصرة (AR)
 مستودع الموقع الشخصي لـ **إسلام لطفي** (مطور برمجيات، أنظمة مدمجة ESP32، وصيانة أجهزة — حلب، سوريا).
