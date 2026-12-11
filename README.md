@@ -14,6 +14,7 @@ Personal portfolio and CV repository for **Islam Lutfi** — Software Developer,
 - **قواعد البيانات:** MySQL، Firebase، Supabase، واجهات برمجة التطبيقات
 - **الأنظمة المدمجة والصيانة:** ESP32، Arduino، PlatformIO، BLE، فحص وصيانة الهواتف والحواسيب
 - **المشاريع:** SharePull، Sultan Agent، ESP32 Password & TOTP Vault، Wi-Fi Motion Sensing Prototype، نظام إدارة المراكز التعليمية، Library، Gilgamesh Photo Contest
+
 Links
 Portfolio: https://islam-lutfi.github.io/
 
