@@ -1,26 +1,44 @@
 (function () {
-  const STORAGE_KEY = "islam_portfolio_lang";
+  const STORAGE_KEY = 'portfolio_lang';
   const htmlEl = document.documentElement;
-  const toggleBtn = document.getElementById("lang-toggle");
+  const toggleBtn = document.getElementById('langBtn') || document.querySelector('.lang-btn');
 
   function applyLanguage(lang) {
-    const safeLang = lang === "en" ? "en" : "ar";
-    htmlEl.setAttribute("lang", safeLang);
-    htmlEl.setAttribute("dir", safeLang === "ar" ? "rtl" : "ltr");
-    localStorage.setItem(STORAGE_KEY, safeLang);
+    const isEn = lang === 'en';
+    const nextLang = isEn ? 'en' : 'ar';
+
+    htmlEl.setAttribute('lang', nextLang);
+    htmlEl.setAttribute('dir', isEn ? 'ltr' : 'rtl');
 
     if (toggleBtn) {
-      toggleBtn.textContent = safeLang === "ar" ? "English" : "العربية";
+      toggleBtn.textContent = isEn ? 'عربي' : 'English';
+    }
+
+    try {
+      localStorage.setItem(STORAGE_KEY, nextLang);
+    } catch (e) {
+      // تجاهل أخطاء التخزين المحلي في حال عدم توفره
     }
   }
 
-  const savedLang = localStorage.getItem(STORAGE_KEY) || "ar";
-  applyLanguage(savedLang);
+  let initialLang = 'en';
+  try {
+    const savedLang = localStorage.getItem(STORAGE_KEY);
+    if (savedLang === 'en' || savedLang === 'ar') {
+      initialLang = savedLang;
+    } else if (htmlEl.getAttribute('lang') === 'ar') {
+      initialLang = 'en';
+    }
+  } catch (e) {
+    initialLang = 'en';
+  }
+
+  applyLanguage(initialLang);
 
   if (toggleBtn) {
-    toggleBtn.addEventListener("click", function () {
-      const current = htmlEl.getAttribute("lang");
-      applyLanguage(current === "ar" ? "en" : "ar");
+    toggleBtn.addEventListener('click', function () {
+      const currentLang = htmlEl.getAttribute('lang') === 'en' ? 'en' : 'ar';
+      applyLanguage(currentLang === 'en' ? 'ar' : 'en');
     });
   }
 })();
