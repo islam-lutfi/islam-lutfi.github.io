@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ESP32 Password &amp; TOTP Vault | إسلام لطفي</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-dot"></span>
+        <span data-lang="ar">إسلام لطفي</span>
+        <span data-lang="en">Islam Lutfi</span>
+      </a>
+
+      <nav class="nav-actions">
+        <a href="../index.html" class="nav-link" data-lang="ar">الرئيسية</a>
+        <a href="../index.html" class="nav-link" data-lang="en">Home</a>
+        <button id="lang-toggle" class="lang-btn" type="button">English</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <a href="../index.html#projects" class="back-link">
+      <span data-lang="ar">→ العودة إلى قائمة المشاريع</span>
+      <span data-lang="en">← Back to Projects</span>
+    </a>
+
+    <section class="detail-hero">
+      <span class="project-category" data-lang="ar">هاردوير وأنظمة مدمجة • حماية الحسابات</span>
+      <span class="project-category" data-lang="en">Embedded Hardware • Account Security</span>
+      <h1>ESP32 Password &amp; TOTP Vault</h1>
+      <p class="detail-lead" data-lang="ar">
+        جهاز إلكتروني مستقل بحجم الجيب مزوّد بشاشة لمس، يعمل كخزنة آمنة لحفظ كلمات المرور وتوليد رموز التحقق الثنائي (مثل تطبيقات المصادقة) دون اتصال بالإنترنت.
+      </p>
+      <p class="detail-lead" data-lang="en">
+        A standalone pocket-sized touchscreen hardware device acting as an offline vault for storing passwords and generating two-factor authentication codes.
+      </p>
+
+      <div class="tech-tags">
+        <span class="tech-tag">ESP32</span>
+        <span class="tech-tag">C++</span>
+        <span class="tech-tag">LVGL UI</span>
+        <span class="tech-tag">ST7796 / GT911 Touch</span>
+        <span class="tech-tag">BLE Time Sync</span>
+        <span class="tech-tag">PlatformIO</span>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>
+        <span class="brand-dot"></span>
+        <span data-lang="ar">فكرة الجهاز وفائدته العملية</span>
+        <span data-lang="en">Device Concept &amp; Practical Value</span>
+      </h2>
+      <ul class="feature-list">
+        <li data-lang="ar">
+          <strong>عزل تام عن الإنترنت:</strong> تبقى كلمات المرور ومفاتيح التحقق محفوظة داخل القطعة الإلكترونية نفسها بعيداً عن مخاطر الاختراق السحابي.
+        </li>
+        <li data-lang="en">
+          <strong>Complete Offline Isolation:</strong> Passwords and authentication keys stay inside the physical hardware away from online threats.
+        </li>
+
+        <li data-lang="ar">
+          <strong>توليد رموز التحقق الثنائي (TOTP):</strong> عرض رموز الدخول المتغيرة كل 30 ثانية مباشرة على شاشة الجهاز.
+        </li>
+        <li data-lang="en">
+          <strong>Two-Factor Code Generation:</strong> Displays time-based 6-digit login codes directly on the built-in screen.
+        </li>
+
+        <li data-lang="ar">
+          <strong>مزامنة الوقت عبر البلوتوث (BLE):</strong> ضبط الساعة الداخلية بدقة عند الحاجة دون ربط الجهاز بالشبكة.
+        </li>
+        <li data-lang="en">
+          <strong>Bluetooth Time Sync:</strong> Accurately synchronizes internal time via BLE without connecting the device to Wi-Fi.
+        </li>
+      </ul>
+    </section>
+
+    <section class="detail-section">
+      <h2>
+        <span class="brand-dot"></span>
+        <span data-lang="ar">صور الجهاز والواجهة</span>
+        <span data-lang="en">Hardware &amp; UI Photos</span>
+      </h2>
+      <div class="photo-placeholder">
+        <p data-lang="ar">سيتم إضافة صور الجهاز الفعلي وواجهته قريباً.</p>
+        <p data-lang="en">Photos of the physical prototype and touchscreen UI will be added soon.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="dev-signature" title="Developer Signature">ȊＳᴸǟₘ ℓᵤⱡẜℑ</span>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
